@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 316" width="100%" role="img" aria-label="Research to Execution Closed-Loop Architecture">
+  <title>Research to Execution Loop — Eight Connected Domains</title>
+  <defs>
+    <linearGradient id="ad-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="ad-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#2E4A68" opacity="0.35"/>
+    </pattern>
+    <path id="ad-loop" d="M 139 104 H 978 V 230 H 18 V 104 H 139"/>
+  </defs>
+  <style><![CDATA[
+    .ad-route {
+      stroke-dasharray: 6 8;
+      animation: adRoute 4.5s linear infinite;
+    }
+    .ad-hot {
+      animation: adHot 3.6s ease-in-out infinite;
+    }
+    @keyframes adRoute {
+      to { stroke-dashoffset: -56; }
+    }
+    @keyframes adHot {
+      0%, 100% { opacity: 0.88; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ad-route, .ad-hot {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <rect x="2" y="2" width="996" height="312" rx="16" fill="url(#ad-bg)" stroke="#243449" stroke-width="1.5"/>
+  <rect x="2" y="2" width="996" height="312" rx="16" fill="url(#ad-dots)"/>
+
+  <!-- Header -->
+  <text x="32" y="34" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#38BDF8">// RESEARCH_TO_EXECUTION_LOOP</text>
+  <text x="292" y="34" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#94A3B8">DISCOVERY ➔ HPC &amp; ML ➔ CLINICAL V&amp;V ➔ PRODUCTION SYSTEMS</text>
+  <circle cx="888" cy="30" r="3.5" fill="#34D399"/>
+  <text x="968" y="34" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#CBD5E1">08 MODULES</text>
+
+  <!-- Closed Loop Bus & Signal Packets (Drawn Under Cards) -->
+  <use href="#ad-loop" fill="none" stroke="#38BDF8" stroke-width="1.6" opacity="0.55" class="ad-route"/>
+  <circle r="4" fill="#38BDF8"><animateMotion dur="12s" begin="0s" repeatCount="indefinite"><mpath href="#ad-loop"/></animateMotion></circle><circle r="4" fill="#34D399"><animateMotion dur="12s" begin="3s" repeatCount="indefinite"><mpath href="#ad-loop"/></animateMotion></circle><circle r="4" fill="#38BDF8"><animateMotion dur="12s" begin="6s" repeatCount="indefinite"><mpath href="#ad-loop"/></animateMotion></circle><circle r="4" fill="#34D399"><animateMotion dur="12s" begin="9s" repeatCount="indefinite"><mpath href="#ad-loop"/></animateMotion></circle>
+
+  <!-- 8 Fixed Cards -->
+  <g class="ad-hot" style="animation-delay: 0s;"><rect x="32" y="62" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="32" y="72" width="4" height="64" rx="2" fill="#38BDF8"/><text x="48" y="86" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#38BDF8">01 / CORPUS</text><text x="48" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">CSD · PDB · AlphaFold</text><text x="48" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">1.2M+ crystals &amp; 214M AF4</text></g><g class="ad-hot" style="animation-delay: 0.4s;"><rect x="270" y="62" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="270" y="72" width="4" height="64" rx="2" fill="#38BDF8"/><text x="286" y="86" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#38BDF8">02 / HPC</text><text x="286" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">ParamBrahma Cluster</text><text x="286" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">-60% pipeline runtime cut</text></g><g class="ad-hot" style="animation-delay: 0.8s;"><rect x="508" y="62" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="508" y="72" width="4" height="64" rx="2" fill="#34D399"/><text x="524" y="86" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#34D399">03 / PROTEIN ML</text><text x="524" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Mutalyze &amp; FoldX API</text><text x="524" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">ΔΔG r = 0.837 calibration</text></g><g class="ad-hot" style="animation-delay: 1.2s;"><rect x="746" y="62" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="746" y="72" width="4" height="64" rx="2" fill="#34D399"/><text x="762" y="86" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#34D399">04 / OPEN ATLAS</text><text x="762" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">MolBridge Web App</text><text x="762" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">15+ noncovalent families</text></g><g class="ad-hot" style="animation-delay: 1.6s;"><rect x="746" y="188" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="746" y="198" width="4" height="64" rx="2" fill="#F3B084"/><text x="762" y="212" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#F3B084">05 / CLINICAL V&amp;V</text><text x="762" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Velsera Comparator</text><text x="762" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">100% team adoption · LOR</text></g><g class="ad-hot" style="animation-delay: 2.0s;"><rect x="508" y="188" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="508" y="198" width="4" height="64" rx="2" fill="#F3B084"/><text x="524" y="212" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#F3B084">06 / SCI-OPS</text><text x="524" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Nucleovir R&amp;D Ops</text><text x="524" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Workflows &amp; NAS/RBAC</text></g><g class="ad-hot" style="animation-delay: 2.4s;"><rect x="270" y="188" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="270" y="198" width="4" height="64" rx="2" fill="#818CF8"/><text x="286" y="212" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#818CF8">07 / AST &amp; 3D</text><text x="286" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">OptiScan &amp; HEPBlender</text><text x="286" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">0% FP LibCST · C++17/gRPC</text></g><g class="ad-hot" style="animation-delay: 2.8s;"><rect x="32" y="188" width="214" height="84" rx="8" fill="#161F30" stroke="#243449" stroke-width="1.2"/><rect x="32" y="198" width="4" height="64" rx="2" fill="#818CF8"/><text x="48" y="212" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#818CF8">08 / STEM AI</text><text x="48" y="235" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Outlier RLHF &amp; Aegis</text><text x="48" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">CoT audits · Playwright MV3</text></g>
+
+  <!-- Footer -->
+  <text x="32" y="296" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">INPUT: MACROMOLECULAR &amp; CLINICAL DATA</text>
+  <text x="968" y="296" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">OUTPUT: VERIFIED SCIENTIFIC SOFTWARE</text>
+</svg>

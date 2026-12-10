@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="100%" role="img" aria-label="Shobhit Vats Sharma — Researcher and Systems Builder Control Plane">
+  <title>Shobhit Vats Sharma — Researcher &amp; Systems Builder</title>
+  <defs>
+    <linearGradient id="hd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="hd-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 H 0 V 28" fill="none" stroke="#1B283A" stroke-width="0.7" opacity="0.55"/>
+      <circle cx="0" cy="0" r="0.9" fill="#38BDF8" opacity="0.22"/>
+    </pattern>
+    <filter id="hd-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="7"/>
+      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.025 0"/>
+    </filter>
+    <radialGradient id="hd-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hd-scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hd-stage-clip">
+      <rect x="2" y="2" width="996" height="386" rx="16"/>
+    </clipPath>
+    <path id="hd-e1" d="M 654 124 L 778 180"/><path id="hd-e2" d="M 902 124 L 778 180"/><path id="hd-e3" d="M 644 180 L 778 180"/><path id="hd-e4" d="M 778 180 L 912 180"/><path id="hd-e5" d="M 664 236 L 778 180"/><path id="hd-e6" d="M 778 180 L 892 236"/><path id="hd-e7" d="M 654 124 L 644 180 L 664 236"/><path id="hd-e8" d="M 902 124 L 912 180 L 892 236"/>
+  </defs>
+  <style><![CDATA[
+    .hd-wire {
+      stroke-dasharray: 5 6;
+      animation: hdFlow 5s linear infinite;
+    }
+    .hd-pulse {
+      animation: hdPulse 2.6s ease-in-out infinite;
+    }
+    .hd-scan {
+      animation: hdScan 9s linear infinite;
+    }
+    .hd-boot {
+      animation: hdBoot 0.65s cubic-bezier(0.2, 0.75, 0.2, 1) both;
+    }
+    @keyframes hdFlow {
+      to { stroke-dashoffset: -44; }
+    }
+    @keyframes hdPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes hdScan {
+      from { transform: translateX(-220px); }
+      to { transform: translateX(1120px); }
+    }
+    @keyframes hdBoot {
+      from { opacity: 0.75; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hd-wire, .hd-pulse, .hd-scan, .hd-boot {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- Base Architectural Stage -->
+  <rect x="2" y="2" width="996" height="386" rx="16" fill="url(#hd-bg)" stroke="#243449" stroke-width="1.5"/>
+  <g clip-path="url(#hd-stage-clip)">
+    <rect x="2" y="2" width="996" height="386" fill="url(#hd-grid)"/>
+    <rect x="2" y="2" width="996" height="386" filter="url(#hd-grain)" opacity="0.6"/>
+    <rect x="0" y="2" width="160" height="386" fill="url(#hd-scan)" class="hd-scan"/>
+  </g>
+
+  <!-- Top Control Bar -->
+  <circle cx="32" cy="27" r="4" fill="#F87171" opacity="0.88"/>
+  <circle cx="46" cy="27" r="4" fill="#FBBF24" opacity="0.88"/>
+  <circle cx="60" cy="27" r="4" fill="#34D399" opacity="0.88"/>
+  <text x="78" y="31" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#94A3B8">SHOBHIT VATS SHARMA  ·  IISER PUNE '26</text>
+
+  <circle cx="718" cy="27" r="4" fill="#34D399" class="hd-pulse"/>
+  <text x="974" y="31" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#34D399">OPEN TO ROLES &amp; PHD · PUNE, IN</text>
+  <line x1="24" y1="48" x2="976" y2="48" stroke="#243449" stroke-width="1"/>
+
+  <!-- Left Identity Panel -->
+  <g class="hd-boot">
+    <rect x="24" y="64" width="540" height="210" rx="10" fill="#161F30" stroke="#243449" stroke-width="1.2"/>
+    <rect x="24" y="64" width="5" height="210" rx="2.5" fill="#38BDF8"/>
+
+    <text x="48" y="92" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#38BDF8">// SCIENCE × COMPUTATION &amp; AI × EXECUTION</text>
+    <text x="46" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">SHOBHIT VATS SHARMA</text>
+    <text x="48" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#CBD5E1">Researcher &amp; Systems Builder — Structural Bio, Sci-Ops &amp; AI</text>
+    <line x1="48" y1="176" x2="540" y2="176" stroke="#243449" stroke-width="1"/>
+    <text x="48" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Final-year BS-MS researcher (Sai Lab, IISER Pune) &amp; AIC-SEED Fellow.</text>
+    <text x="48" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Creator of MolBridge · Velsera KB V&amp;V · Nucleovir Ops · Outlier AI.</text>
+
+    <!-- Fixed-Coordinate Domain Chips -->
+    <rect x="48" y="238" width="154" height="24" rx="5" fill="#13293D" stroke="#2E4A68" stroke-width="1"/>
+    <text x="125" y="254" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">STRUCTURAL BIO &amp; HPC</text>
+
+    <rect x="212" y="238" width="158" height="24" rx="5" fill="#0E2923" stroke="#34D399" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="291" y="254" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#34D399">CLINICAL GENOMICS V&amp;V</text>
+
+    <rect x="380" y="238" width="160" height="24" rx="5" fill="#2A1F1D" stroke="#F3B084" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="460" y="254" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F3B084">BIOTECH OPS &amp; AST AI</text>
+  </g>
+
+  <!-- Left Bottom 3 Telemetry Modules -->
+  <g class="hd-boot" style="animation-delay: 90ms;">
+    <rect x="24" y="286" width="172" height="82" rx="10" fill="#161F30" stroke="#243449" stroke-width="1.2"/>
+    <text x="40" y="308" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#94A3B8">CORPUS SCALE</text>
+    <text x="40" y="338" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="24" font-weight="800" fill="#38BDF8">214M+</text>
+    <text x="40" y="356" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#CBD5E1">AF4 &amp; 1.2M+ CSD</text>
+  </g>
+  <g class="hd-boot" style="animation-delay: 160ms;">
+    <rect x="208" y="286" width="172" height="82" rx="10" fill="#161F30" stroke="#243449" stroke-width="1.2"/>
+    <text x="224" y="308" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#94A3B8">PARAMBRAHMA HPC</text>
+    <text x="224" y="338" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="24" font-weight="800" fill="#34D399">-60%</text>
+    <text x="224" y="356" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#CBD5E1">PIPELINE RUNTIME</text>
+  </g>
+  <g class="hd-boot" style="animation-delay: 230ms;">
+    <rect x="392" y="286" width="172" height="82" rx="10" fill="#161F30" stroke="#243449" stroke-width="1.2"/>
+    <text x="408" y="308" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#94A3B8">CLINICAL &amp; ML</text>
+    <text x="408" y="338" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="24" font-weight="800" fill="#F3B084">100%</text>
+    <text x="408" y="356" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#CBD5E1">V&amp;V · r=0.837 ΔΔG</text>
+  </g>
+
+  <!-- Right Panel: Biomolecular Sigma-Hole & Signal Lattice -->
+  <rect x="580" y="64" width="396" height="304" rx="10" fill="#1A2538" stroke="#243449" stroke-width="1.2"/>
+  <text x="600" y="88" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#38BDF8">σ-HOLE &amp; SYSTEMS LATTICE // MOLBRIDGE</text>
+  <line x1="596" y1="98" x2="960" y2="98" stroke="#243449" stroke-width="1"/>
+
+  <!-- Central Halo & Signal Edges -->
+  <circle cx="778" cy="180" r="62" fill="url(#hd-halo)"/>
+  <circle cx="778" cy="180" r="44" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 5" opacity="0.45" class="hd-wire"/>
+  <g stroke="#2E4A68" stroke-width="1.2" fill="none" opacity="0.75">
+    <use href="#hd-e1"/><use href="#hd-e2"/><use href="#hd-e3"/><use href="#hd-e4"/><use href="#hd-e5"/><use href="#hd-e6"/><use href="#hd-e7"/><use href="#hd-e8"/>
+  </g>
+  <!-- Moving Signal Photons along Lattice Edges -->
+  <g>
+    <circle r="3" fill="#38BDF8"><animateMotion dur="4.2s" begin="0s" repeatCount="indefinite"><mpath href="#hd-e1"/></animateMotion></circle><circle r="3" fill="#34D399"><animateMotion dur="4.8s" begin="0.7s" repeatCount="indefinite"><mpath href="#hd-e2"/></animateMotion></circle><circle r="3" fill="#F3B084"><animateMotion dur="3.6s" begin="1.2s" repeatCount="indefinite"><mpath href="#hd-e3"/></animateMotion></circle><circle r="3" fill="#38BDF8"><animateMotion dur="3.9s" begin="0.4s" repeatCount="indefinite"><mpath href="#hd-e4"/></animateMotion></circle><circle r="3" fill="#818CF8"><animateMotion dur="4.5s" begin="1.6s" repeatCount="indefinite"><mpath href="#hd-e5"/></animateMotion></circle><circle r="3" fill="#34D399"><animateMotion dur="4.1s" begin="2.0s" repeatCount="indefinite"><mpath href="#hd-e6"/></animateMotion></circle><circle r="3" fill="#38BDF8"><animateMotion dur="6.2s" begin="0.5s" repeatCount="indefinite"><mpath href="#hd-e7"/></animateMotion></circle><circle r="3" fill="#34D399"><animateMotion dur="6.2s" begin="1.5s" repeatCount="indefinite"><mpath href="#hd-e8"/></animateMotion></circle>
+  </g>
+
+  <!-- Central Hub Pill + 6 Perimeter Fixed Nodes (Drawn Over Wires) -->
+  <rect x="726" y="168" width="104" height="24" rx="12" fill="#13293D" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="778" y="184" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#F8FAFC">S···O σ-Hole</text>
+  <g><rect x="604" y="112" width="100" height="24" rx="6" fill="#161F30" stroke="#38BDF8" stroke-width="1.2"/><text x="654" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">1.2M+ CSD</text></g><g><rect x="852" y="112" width="100" height="24" rx="6" fill="#161F30" stroke="#34D399" stroke-width="1.2"/><text x="902" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">214M AF-v4</text></g><g><rect x="594" y="168" width="100" height="24" rx="6" fill="#161F30" stroke="#F3B084" stroke-width="1.2"/><text x="644" y="184" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">FoldX ΔΔG</text></g><g><rect x="862" y="168" width="100" height="24" rx="6" fill="#161F30" stroke="#38BDF8" stroke-width="1.2"/><text x="912" y="184" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">ClinVar V&amp;V</text></g><g><rect x="614" y="224" width="100" height="24" rx="6" fill="#161F30" stroke="#818CF8" stroke-width="1.2"/><text x="664" y="240" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">LibCST AST</text></g><g><rect x="842" y="224" width="100" height="24" rx="6" fill="#161F30" stroke="#34D399" stroke-width="1.2"/><text x="892" y="240" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">Sci-Ops NAS</text></g>
+
+  <!-- Bottom Free-Energy ΔΔG Waveform Strip -->
+  <line x1="596" y1="268" x2="960" y2="268" stroke="#243449" stroke-width="1"/>
+  <path id="hd-trace" d="M 600 302 L 628 302 L 638 292 L 648 310 L 658 302 L 692 302 L 704 284 L 716 314 L 728 302 L 768 302 L 780 288 L 792 311 L 804 302 L 844 302 L 856 286 L 868 313 L 880 302 L 920 302 L 930 293 L 940 308 L 950 302 L 958 302" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round"/>
+  <circle r="4" fill="#F8FAFC">
+    <animateMotion dur="6.5s" repeatCount="indefinite">
+      <mpath href="#hd-trace"/>
+    </animateMotion>
+  </circle>
+  <text x="600" y="334" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#34D399">d &lt; ΣvdW · θ ≈ 176° · 15+ families</text>
+  <text x="600" y="353" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#94A3B8">Mutalyze r=0.837 · OptiScan 0.0% FP</text>
+</svg>

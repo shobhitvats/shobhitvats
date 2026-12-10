@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Profile Visualizers
 
 on:
   schedule:
@@ -8,7 +8,8 @@ on:
     branches:
       - main
     paths:
-      - ".github/workflows/snake.yml"
+      - ".github/workflows/visualizers.yml"
+      - ".github/profile-3d-contrib.json"
 
 permissions:
   contents: write
@@ -19,7 +20,17 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate github-contribution-grid-snake.svg
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+
+      - name: Generate 3D Isometric Contribution Skyline
+        uses: yoshi389111/github-profile-3d-contrib@e235d118909be71eb7edb05482a3de4e76156df3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-contrib.json
+
+      - name: Generate Animated Contribution Snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -29,7 +40,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Push snake animation to output branch
+      - name: Stage generated SVGs into dist
+        run: |
+          mkdir -p dist
+          cp -v profile-3d-contrib/*.svg dist/
+          ls -la dist/
+
+      - name: Publish generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865
         with:
           target_branch: output

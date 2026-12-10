@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 224" width="100%" role="img" aria-label="Verified Codebase and Impact Telemetry">
+  <title>Verified Codebase &amp; Impact Telemetry</title>
+  <defs>
+    <linearGradient id="tl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#F3EDE2"/>
+    </linearGradient>
+    <clipPath id="tl-bar-clip">
+      <rect x="32" y="48" width="936" height="14" rx="7"/>
+    </clipPath>
+    <linearGradient id="tl-glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style><![CDATA[
+    .tl-glint {
+      animation: tlGlint 5.5s ease-in-out infinite;
+    }
+    @keyframes tlGlint {
+      from { transform: translateX(-140px); }
+      to { transform: translateX(1020px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tl-glint { animation: none !important; }
+    }
+  ]]></style>
+
+  <rect x="2" y="2" width="996" height="220" rx="16" fill="url(#tl-bg)" stroke="#D4C5AE" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="32" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#9A4D1C">// VERIFIED_CODEBASE_&amp;_IMPACT_TELEMETRY</text>
+  <text x="968" y="32" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#635040">24 PUBLIC REPOS · 3.81M BYTES</text>
+
+  <!-- Fully Drawn Proportional Language Bar with Glint Scanner -->
+  <g clip-path="url(#tl-bar-clip)">
+    <rect x="32" y="48" width="525" height="14" fill="#9A4D1C"/><rect x="557" y="48" width="207" height="14" fill="#3B5998"/><rect x="764" y="48" width="132" height="14" fill="#C47D3B"/><rect x="896" y="48" width="48" height="14" fill="#1E6035"/><rect x="944" y="48" width="24" height="14" fill="#635040"/>
+    <rect x="0" y="48" width="120" height="14" fill="url(#tl-glint)" class="tl-glint"/>
+  </g>
+
+  <!-- Legend -->
+  <circle cx="37" cy="79" r="4.5" fill="#9A4D1C"/><text x="48" y="83" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4A3A2C">Python 56.1%</text><circle cx="211" cy="79" r="4.5" fill="#3B5998"/><text x="222" y="83" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4A3A2C">TypeScript / JS 22.1%</text><circle cx="433" cy="79" r="4.5" fill="#C47D3B"/><text x="444" y="83" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4A3A2C">HTML / CSS 14.1%</text><circle cx="637" cy="79" r="4.5" fill="#1E6035"/><text x="648" y="83" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4A3A2C">C++17 5.1%</text><circle cx="793" cy="79" r="4.5" fill="#635040"/><text x="804" y="83" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#4A3A2C">Nix / Shell 2.6%</text>
+
+  <!-- 4 Proof Tiles -->
+  <g transform="translate(32, 104)"><rect width="222" height="96" rx="10" fill="#FFFFFF" stroke="#D4C5AE" stroke-width="1.2"/><rect x="0" y="14" width="4" height="68" rx="2" fill="#9A4D1C"/><text x="18" y="42" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="27" font-weight="800" fill="#9A4D1C">60%</text><text x="18" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1F140B">HPC Runtime Cut</text><text x="18" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#635040">ParamBrahma · 214M AF4</text></g><g transform="translate(270, 104)"><rect width="222" height="96" rx="10" fill="#FFFFFF" stroke="#D4C5AE" stroke-width="1.2"/><rect x="0" y="14" width="4" height="68" rx="2" fill="#1E6035"/><text x="18" y="42" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="27" font-weight="800" fill="#1E6035">15+</text><text x="18" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1F140B">σ-Hole Families</text><text x="18" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#635040">MolBridge Live Atlas</text></g><g transform="translate(508, 104)"><rect width="222" height="96" rx="10" fill="#FFFFFF" stroke="#D4C5AE" stroke-width="1.2"/><rect x="0" y="14" width="4" height="68" rx="2" fill="#7C3B12"/><text x="18" y="42" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="27" font-weight="800" fill="#7C3B12">100%</text><text x="18" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1F140B">Velsera V&amp;V Team</text><text x="18" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#635040">Gold-Set Comparator · LOR</text></g><g transform="translate(746, 104)"><rect width="222" height="96" rx="10" fill="#FFFFFF" stroke="#D4C5AE" stroke-width="1.2"/><rect x="0" y="14" width="4" height="68" rx="2" fill="#4338CA"/><text x="18" y="42" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="27" font-weight="800" fill="#4338CA">0.837</text><text x="18" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1F140B">Mutalyze ΔΔG (r)</text><text x="18" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#635040">0.0% FP OptiScan AST</text></g>
+</svg>
