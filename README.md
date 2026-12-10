@@ -1,129 +1,150 @@
 <div align="center">
 
-  <!-- Hero Banner (Auto-switches Dark Obsidian / Light Editorial Warm) -->
+  <!-- 1. Full-Bleed Animated Scientific Control-Plane Hero (Auto Dark/Light) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=1">
-    <img src="assets/banner-dark.svg?v=1" width="100%" alt="Shobhit Vats Sharma — Researcher and Systems Builder">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2">
+    <img src="./assets/hero-dark.svg?v=2" width="100%" alt="Shobhit Vats Sharma — Researcher and Systems Builder Control Plane">
   </picture>
 
   <br><br>
 
-  <!-- Primary Navigation & Verified Credentials -->
+  <!-- 2. Uniform Primary Navigation & Credentials -->
   <p align="center">
-    <a href="https://shobhitvats.github.io/">
-      <img src="https://img.shields.io/badge/Official_Portfolio-shobhitvats.github.io-9A4D1C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
-    </a>
-    &nbsp;
-    <a href="https://molbridge.streamlit.app/">
-      <img src="https://img.shields.io/badge/MolBridge-Live_Web_App-1E6035?style=for-the-badge&logo=streamlit&logoColor=white" alt="MolBridge Live App" />
-    </a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/shobhit-vats-s-204427132">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="https://shobhitvats.github.io/assets/resume.pdf">
-      <img src="https://img.shields.io/badge/Resume-Ops,_Systems_%26_Bio-161F30?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF" />
-    </a>
-    &nbsp;
-    <a href="https://shobhitvats.github.io/assets/cv-research.pdf">
-      <img src="https://img.shields.io/badge/Research_CV-Academic_PDF-161F30?style=for-the-badge&logo=academia&logoColor=white" alt="Research CV PDF" />
-    </a>
-    &nbsp;
-    <a href="mailto:shobhitvats1122@gmail.com">
-      <img src="https://img.shields.io/badge/Email-shobhitvats1122-38BDF8?style=for-the-badge&logo=gmail&logoColor=0B0F17" alt="Email" />
-    </a>
+    <a href="https://shobhitvats.github.io/"><img src="https://img.shields.io/badge/Portfolio-shobhitvats.github.io-9A4D1C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" /></a>
+    <a href="https://molbridge.streamlit.app/"><img src="https://img.shields.io/badge/MolBridge-Live_App-1E6035?style=for-the-badge&logo=streamlit&logoColor=white" alt="MolBridge Live App" /></a>
+    <a href="https://www.linkedin.com/in/shobhit-vats-s-204427132"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://shobhitvats.github.io/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-Ops,_Systems_%26_Bio-161F30?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume PDF" /></a>
+    <a href="https://shobhitvats.github.io/assets/cv-research.pdf"><img src="https://img.shields.io/badge/Research_CV-PDF-161F30?style=for-the-badge&logo=academia&logoColor=white" alt="Research CV PDF" /></a>
+    <a href="https://shobhitvats.github.io/about.html#recommendation"><img src="https://img.shields.io/badge/Endorsements-LORs-1E6035?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Endorsements and LORs" /></a>
+    <a href="mailto:shobhitvats1122@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-38BDF8?style=for-the-badge&logo=gmail&logoColor=0B0F17" alt="Email" /></a>
   </p>
 
-  <!-- Swinging Researcher ID Lanyard + Technical Capability Orbit -->
   <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/lanyard-dark.svg?v=1">
-      <source media="(prefers-color-scheme: light)" srcset="assets/lanyard-light.svg?v=1">
-      <img src="assets/lanyard-dark.svg?v=1" width="38%" alt="Shobhit Vats Sharma — IISER Pune Credential Badge">
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg?v=1">
-      <source media="(prefers-color-scheme: light)" srcset="assets/orbit-light.svg?v=1">
-      <img src="assets/orbit-dark.svg?v=1" width="60%" alt="Bio × AI Capability Orbit and Four Engineering Pillars">
-    </picture>
+    <strong>Final-year BS-MS Researcher @ IISER Pune (Sai Lab) · AIC-SEED Fellow</strong><br>
+    Bridging structural bioinformatics, clinical genomics V&amp;V, biotech scientific operations, and deterministic AI/AST systems.
   </p>
-
-  <!-- Quantified Research & Industry Telemetry -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg?v=1">
-    <img src="assets/metrics-dark.svg?v=1" width="100%" alt="Quantified Impact Telemetry">
-  </picture>
 
 </div>
 
 ---
 
-### Core Domains & Flagship Case Studies
+### `// RESEARCH_TO_EXECUTION_LOOP`
 
-> Final-Year BS-MS Researcher @ **IISER Pune** (Prof. Saikrishnan Kayarat's Lab) · **AIC-SEED Fellow** · Working across computational structural biology, biotech scientific operations, clinical genomics V&V automation, and scientific AI systems.
-
-| Domain / Organization | What I Built & Verified Impact | Repositories & Case Studies |
-| :--- | :--- | :--- |
-| **Computational Structural Biology**<br><sub>IISER Pune · Sai Lab</sub> | Master's thesis quantifying chalcogen (`S···O`), pnictogen, and tetrel σ-hole interactions across `>1.2M` CSD entries, experimental PDB structures, kinematic polymer null models, ClinVar variants, and `214M` AlphaFold DB v4 models on ParamBrahma HPC (**60% runtime reduction**). | [**Case Study**](https://shobhitvats.github.io/projects/sai-lab.html) · [**MolBridge**](https://shobhitvats.github.io/projects/molbridge.html) · [**Live App**](https://molbridge.streamlit.app/)<br>[`MolBridge-NonCovalent-Atlas`](https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas) · [`PDB_Python_codes`](https://github.com/shobhitvats/PDB_Python_codes) |
-| **Biotech Scientific Operations**<br><sub>Nucleovir Therapeutics · Founder's Office</sub> | Built internal R&D project tracking workflows, digital data organization standards, workflow templates, technical documentation, and internal NAS/Samba network storage & RBAC permissions across wet-lab, bioinformatics, and AI workstreams. | [**Sci-Ops Case Study**](https://shobhitvats.github.io/projects/sciops.html) · [**Portfolio Summary**](https://shobhitvats.github.io/about.html#recommendation) |
-| **Clinical Genomics KB V&V**<br><sub>Velsera</sub> | Architected a standalone Python validation & multi-stage Comparator Analysis tool across Gold Set clinical curations, ontology matching, and 3+ UAT rounds — adopted by **100%** of the KB V&V team and endorsed by Dr. Gargi Nanda. | [**Velsera Case Study**](https://shobhitvats.github.io/projects/velsera.html) · [**Full LOR & Endorsements**](https://shobhitvats.github.io/about.html#recommendation) |
-| **Protein Stability & Physics + ML**<br><sub>Mutalyze & FoldX API</sub> | Physics-based ΔΔG protein stability prediction calibrated with ML (**r = 0.837** correlation) plus a Flask REST API automating FoldX `RepairPDB` and `BuildModel` mutation exploration for Sai Lab. | [**ΔΔG Case Study**](https://shobhitvats.github.io/projects/ddg.html) · [`Mutalyze`](https://github.com/shobhitvats/Mutalyze) · [`FoldX_Initial`](https://github.com/shobhitvats/FoldX_Initial) |
-| **STEM LLM Evaluation & RLHF**<br><sub>Outlier AI</sub> | Audited chain-of-thought reasoning, scientific factuality, hallucination boundaries, RLHF preference critiques, and GEM adversarial prompts across Projects Blackbeard, Ather, and Springer. | [**Outlier Case Study**](https://shobhitvats.github.io/projects/outlier.html) |
-
-<details>
-<summary><strong>Explore Additional Systems, Static Analysis &amp; Visualization Engineering</strong></summary>
-
-<br>
-
-- **[OptiScan Static Analysis Engine](https://shobhitvats.github.io/projects/optiscan.html)** — LibCST-powered static analysis engine achieving **0% false positives** on targeted structural anti-patterns.
-- **[Aegis Intelligence Platform](https://shobhitvats.github.io/projects/aegis.html)** — Automated intelligence & capture system built with Playwright, Chrome Manifest V3, and SQLite.
-- **[HEPBlenderFusion](https://shobhitvats.github.io/projects/hep.html)** — High-energy physics & 3D rendering bridge connecting **C++17 / Geant4** and **Blender** over **gRPC / Protobuf**.
-- **[Project Clarity](https://shobhitvats.github.io/projects/clarity.html)** — AST-based codebase knowledge graph & architectural dependency explorer.
-- **[Manim-UI-with-AI](https://github.com/shobhitvats/Manim-UI-with-AI)** — Interactive UI workflow for generating programmatic scientific & mathematical Manim animations.
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg?v=2">
+  <img src="./assets/architecture-dark.svg?v=2" width="100%" alt="Eight connected domains from macromolecular discovery to production systems">
+</picture>
 
 ---
 
-### Scientific Computing & Systems Stack
+### `// FLAGSHIP_SYSTEMS_&_CASE_STUDIES`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white" alt="Nix" />
-  <img src="https://img.shields.io/badge/AlphaFold_%26_PDB-1E6035?style=flat-square" alt="AlphaFold and PDB" />
-  <img src="https://img.shields.io/badge/FoldX_%26_BioPython-9A4D1C?style=flat-square" alt="FoldX and BioPython" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/gRPC_%2F_Protobuf-244C5A?style=flat-square&logo=googlecloud&logoColor=white" alt="gRPC" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <code>STRUCTURAL BIOINFORMATICS · IISER PUNE</code>
+      <h3><a href="https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas">MolBridge: NonCovalent Atlas</a></h3>
+      <p>Master's thesis under Prof. Saikrishnan Kayarat quantifying chalcogen (<code>S···O</code>), pnictogen, and tetrel σ-hole interactions across <strong>&gt;1.2M CSD entries</strong>, PDB structures, ClinVar variants, and <strong>214M AlphaFold DB v4</strong> models on ParamBrahma HPC (<strong>60% runtime reduction</strong>).</p>
+      <a href="https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas/stargazers"><img src="https://img.shields.io/github/stars/shobhitvats/MolBridge-NonCovalent-Atlas?style=flat-square&amp;label=%E2%98%85&amp;labelColor=161F30&amp;color=38BDF8" alt="MolBridge Stars"></a>
+      <a href="https://molbridge.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-Streamlit-1E6035?style=flat-square" alt="MolBridge Live App"></a>
+      <a href="https://shobhitvats.github.io/projects/sai-lab.html"><img src="https://img.shields.io/badge/Case_Study-Sai_Lab-9A4D1C?style=flat-square" alt="Sai Lab Case Study"></a>
+      <a href="https://github.com/shobhitvats/PDB_Python_codes"><img src="https://img.shields.io/badge/Toolkit-PDB__Python__codes-1E293B?style=flat-square" alt="PDB Python Toolkit"></a>
+    </td>
+    <td width="50%" valign="top">
+      <code>PROTEIN STABILITY ML · FOLDX REST</code>
+      <h3><a href="https://github.com/shobhitvats/Mutalyze">Mutalyze v5.0 &amp; FoldX API</a></h3>
+      <p>Physics-based ΔΔG protein stability prediction engine with ML calibration achieving <strong>r = 0.837</strong> correlation, paired with a production Flask REST API wrapping FoldX <code>RepairPDB</code> &amp; <code>BuildModel</code> workflows for Sai Lab.</p>
+      <a href="https://github.com/shobhitvats/Mutalyze"><img src="https://img.shields.io/badge/ΔΔG_Correlation-r%3D0.837-34D399?style=flat-square&amp;labelColor=161F30" alt="Mutalyze Correlation"></a>
+      <a href="https://github.com/shobhitvats/FoldX_Initial"><img src="https://img.shields.io/badge/Repo-FoldX__Initial-38BDF8?style=flat-square&amp;labelColor=161F30" alt="FoldX Initial Repo"></a>
+      <a href="https://shobhitvats.github.io/projects/ddg.html"><img src="https://img.shields.io/badge/Case_Study-ΔΔG_Engine-9A4D1C?style=flat-square" alt="DDG Case Study"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <code>CLINICAL GENOMICS V&amp;V · VELSERA</code>
+      <h3><a href="https://shobhitvats.github.io/projects/velsera.html">Velsera Comparator Automation</a></h3>
+      <p>Architected a standalone Python validation &amp; multi-stage Comparator Analysis tool across Gold Set clinical curations, ontology matching, and 3+ UAT rounds — adopted by <strong>100% of the KB V&amp;V team</strong> and endorsed by Dr. Gargi Nanda.</p>
+      <a href="https://shobhitvats.github.io/projects/velsera.html"><img src="https://img.shields.io/badge/Team_Adoption-100%25-34D399?style=flat-square&amp;labelColor=161F30" alt="100% Adoption"></a>
+      <a href="https://shobhitvats.github.io/about.html#recommendation"><img src="https://img.shields.io/badge/LOR-Dr._Gargi_Nanda-9A4D1C?style=flat-square" alt="LOR Endorsement"></a>
+    </td>
+    <td width="50%" valign="top">
+      <code>BIOTECH SCI-OPS · NUCLEOVIR THERAPEUTICS</code>
+      <h3><a href="https://shobhitvats.github.io/projects/sciops.html">Founder's Office Scientific Operations</a></h3>
+      <p>Designed internal R&amp;D project tracking workflows, digital data organization standards, technical documentation, and NAS/Samba network storage with RBAC permissions across wet-lab, bioinformatics, and AI workstreams.</p>
+      <a href="https://shobhitvats.github.io/projects/sciops.html"><img src="https://img.shields.io/badge/Case_Study-Nucleovir_Sci--Ops-9A4D1C?style=flat-square" alt="Nucleovir Sci-Ops"></a>
+      <a href="https://shobhitvats.github.io/about.html#recommendation"><img src="https://img.shields.io/badge/Portfolio-Endorsements-1E293B?style=flat-square" alt="Portfolio Endorsements"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <code>STATIC ANALYSIS &amp; 3D SIMULATION</code>
+      <h3><a href="https://shobhitvats.github.io/projects/optiscan.html">OptiScan AST, Clarity &amp; HEPBlenderFusion</a></h3>
+      <p>Built <strong>OptiScan</strong> (LibCST static analyzer with <strong>0% false positives</strong>), <strong>Project Clarity</strong> (AST codebase dependency graphs), and <strong>HEPBlenderFusion</strong> bridging <code>C++17 / Geant4</code> &amp; <code>Blender</code> over <code>gRPC / Protobuf</code>.</p>
+      <a href="https://shobhitvats.github.io/projects/optiscan.html"><img src="https://img.shields.io/badge/OptiScan-0%25_False_Positives-38BDF8?style=flat-square&amp;labelColor=161F30" alt="OptiScan"></a>
+      <a href="https://shobhitvats.github.io/projects/hep.html"><img src="https://img.shields.io/badge/HEPBlender-Geant4_gRPC-9A4D1C?style=flat-square" alt="HEPBlenderFusion"></a>
+      <a href="https://shobhitvats.github.io/projects/clarity.html"><img src="https://img.shields.io/badge/Clarity-AST_Graphs-1E293B?style=flat-square" alt="Project Clarity"></a>
+    </td>
+    <td width="50%" valign="top">
+      <code>STEM AI EVAL · INTELLIGENCE &amp; VISUALS</code>
+      <h3><a href="https://shobhitvats.github.io/projects/outlier.html">Outlier RLHF, Aegis &amp; Manim-UI</a></h3>
+      <p>Audited chain-of-thought reasoning, scientific factuality, and adversarial GEM prompts across Outlier Projects Blackbeard, Ather, and Springer; built <strong>Aegis</strong> (Playwright, Chrome MV3, SQLite) and <a href="https://github.com/shobhitvats/Manim-UI-with-AI"><strong>Manim-UI-with-AI</strong></a>.</p>
+      <a href="https://shobhitvats.github.io/projects/outlier.html"><img src="https://img.shields.io/badge/Outlier-STEM_RLHF-34D399?style=flat-square&amp;labelColor=161F30" alt="Outlier AI"></a>
+      <a href="https://shobhitvats.github.io/projects/aegis.html"><img src="https://img.shields.io/badge/Aegis-Playwright_MV3-9A4D1C?style=flat-square" alt="Aegis"></a>
+      <a href="https://github.com/shobhitvats/Manim-UI-with-AI"><img src="https://img.shields.io/badge/Repo-Manim--UI--with--AI-1E293B?style=flat-square" alt="Manim UI"></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Automated Contribution Activity
+### `// CODEBASE_&_IMPACT_TELEMETRY`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=2">
+  <img src="./assets/telemetry-dark.svg?v=2" width="100%" alt="Verified GitHub codebase language breakdown and quantified impact metrics">
+</picture>
+
+<br><br>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/github-contribution-grid-snake-dark.svg" alt="Automated GitHub Contribution Snake" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,ts,js,bash,linux,flask,docker,sqlite,git,githubactions&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,ts,js,bash,linux,flask,docker,sqlite,git,githubactions&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,bash,linux,flask,docker,sqlite,git,githubactions&amp;theme=dark" alt="Core Engineering Toolchain: Python, C++, TypeScript, JavaScript, Bash, Linux, Flask, Docker, SQLite, Git, GitHub Actions">
   </picture>
 </div>
 
 ---
 
-### Connect & Explore
+### `// CONTRIBUTION_TOPOLOGY`
 
 <div align="center">
-  <strong>Portfolio:</strong> <a href="https://shobhitvats.github.io/">shobhitvats.github.io</a> &nbsp;·&nbsp;
-  <strong>About &amp; LORs:</strong> <a href="https://shobhitvats.github.io/about.html">Timeline &amp; Endorsements</a> &nbsp;·&nbsp;
-  <strong>Contact &amp; CVs:</strong> <a href="https://shobhitvats.github.io/contact.html">Direct Contact</a> &nbsp;·&nbsp;
-  <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shobhit-vats-s-204427132">shobhit-vats-s-204427132</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/contrib-3d-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/contrib-3d-light.svg">
+    <img src="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/contrib-3d-dark.svg" width="100%" alt="3D Isometric Contribution Skyline">
+  </picture>
+
+  <details>
+    <summary><strong>View Animated Contribution Snake</strong></summary>
+    <br>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/github-contribution-grid-snake-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/github-contribution-grid-snake.svg">
+      <img src="https://raw.githubusercontent.com/shobhitvats/shobhitvats/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake">
+    </picture>
+  </details>
+</div>
+
+---
+
+<div align="center">
+  <a href="https://shobhitvats.github.io/">Official Website</a> ·
+  <a href="https://shobhitvats.github.io/about.html">About &amp; Endorsements</a> ·
+  <a href="https://shobhitvats.github.io/projects/index.html">All Projects</a> ·
+  <a href="https://shobhitvats.github.io/contact.html">Contact &amp; CVs</a> ·
+  <a href="https://www.linkedin.com/in/shobhit-vats-s-204427132">LinkedIn</a>
 </div>
