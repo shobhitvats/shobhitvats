@@ -47,7 +47,7 @@
       <code>STRUCTURAL BIOINFORMATICS · IISER PUNE</code>
       <h3><a href="https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas">MolBridge: NonCovalent Atlas</a></h3>
       <p>Master's thesis under Prof. Saikrishnan Kayarat quantifying chalcogen (<code>S···O</code>), pnictogen, and tetrel σ-hole interactions across <strong>&gt;1.2M CSD entries</strong>, PDB structures, ClinVar variants, and <strong>214M AlphaFold DB v4</strong> models on ParamBrahma HPC (<strong>60% runtime reduction</strong>).</p>
-      <a href="https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas/stargazers"><img src="https://img.shields.io/github/stars/shobhitvats/MolBridge-NonCovalent-Atlas?style=flat-square&amp;label=%E2%98%85&amp;labelColor=161F30&amp;color=38BDF8" alt="MolBridge Stars"></a>
+      <a href="https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas"><img src="https://img.shields.io/github/stars/shobhitvats/MolBridge-NonCovalent-Atlas?style=flat-square&amp;label=%E2%98%85&amp;labelColor=161F30&amp;color=38BDF8" alt="MolBridge Stars"></a>
       <a href="https://molbridge.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-Streamlit-1E6035?style=flat-square" alt="MolBridge Live App"></a>
       <a href="https://shobhitvats.github.io/projects/sai-lab.html"><img src="https://img.shields.io/badge/Case_Study-Sai_Lab-9A4D1C?style=flat-square" alt="Sai Lab Case Study"></a>
       <a href="https://github.com/shobhitvats/PDB_Python_codes"><img src="https://img.shields.io/badge/Toolkit-PDB__Python__codes-1E293B?style=flat-square" alt="PDB Python Toolkit"></a>
@@ -56,9 +56,9 @@
       <code>PROTEIN STABILITY ML · FOLDX REST</code>
       <h3><a href="https://github.com/shobhitvats/Mutalyze">Mutalyze v5.0 &amp; FoldX API</a></h3>
       <p>Physics-based ΔΔG protein stability prediction engine with ML calibration achieving <strong>r = 0.837</strong> correlation, paired with a production Flask REST API wrapping FoldX <code>RepairPDB</code> &amp; <code>BuildModel</code> workflows for Sai Lab.</p>
-      <a href="https://github.com/shobhitvats/Mutalyze"><img src="https://img.shields.io/badge/ΔΔG_Correlation-r%3D0.837-34D399?style=flat-square&amp;labelColor=161F30" alt="Mutalyze Correlation"></a>
+      <a href="https://github.com/shobhitvats/Mutalyze"><img src="https://img.shields.io/badge/%CE%94%CE%94G_Correlation-r%3D0.837-34D399?style=flat-square&amp;labelColor=161F30" alt="Mutalyze Correlation"></a>
       <a href="https://github.com/shobhitvats/FoldX_Initial"><img src="https://img.shields.io/badge/Repo-FoldX__Initial-38BDF8?style=flat-square&amp;labelColor=161F30" alt="FoldX Initial Repo"></a>
-      <a href="https://shobhitvats.github.io/projects/ddg.html"><img src="https://img.shields.io/badge/Case_Study-ΔΔG_Engine-9A4D1C?style=flat-square" alt="DDG Case Study"></a>
+      <a href="https://shobhitvats.github.io/projects/ddg.html"><img src="https://img.shields.io/badge/Case_Study-%CE%94%CE%94G_Engine-9A4D1C?style=flat-square" alt="DDG Case Study"></a>
     </td>
   </tr>
   <tr>
