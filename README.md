@@ -37,6 +37,17 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <sub><code>OPEN-CORE SCIENTIFIC PLATFORM · APACHE-2.0</code></sub>
+      <h4><a href="https://github.com/shobhitvats/sciforge">SciForge: Local-First Reproducible Scientific Computing Workbench</a></h4>
+      <p>Clean-room, zero-login workbench across Computational Biology, Chemistry, Physics, Materials Science, and Data Science — featuring <strong>16 benchmarked engines</strong> (<strong>157/157 Level-4</strong> checks), <strong>0-token</strong> local capability graph routing (<strong>0.054 ms</strong>), cryptographic <strong>WRROC 1.1</strong> provenance, and an Enterprise Batch 1 Founding Cohort platform.</p>
+      <a href="https://github.com/shobhitvats/sciforge">GitHub Repo ↗</a> ·
+      <a href="https://sciforge.shobhitvats1122.workers.dev">Live Website ↗</a> ·
+      <a href="https://shobhitvats.github.io/projects/sciforge.html">Case Study ↗</a> ·
+      <a href="https://github.com/shobhitvats/sciforge/releases/tag/v5.2.0">3-OS Releases ↗</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <sub><code>STRUCTURAL BIOINFORMATICS · IISER PUNE</code></sub>
       <h4><a href="https://github.com/shobhitvats/MolBridge-NonCovalent-Atlas">MolBridge: NonCovalent Atlas</a></h4>
